@@ -1,0 +1,10 @@
+# Runtime-only dependencies for the deployed app (torch is installed separately in the Dockerfile)
+timm==1.0.32
+scikit-learn==1.10.0
+xgboost==3.5.0
+pandas==3.1.2
+numpy==2.5.5
+requests
+joblib
+pillow
+streamlit==1.69.0
