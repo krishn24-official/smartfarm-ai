@@ -1,0 +1,17 @@
+.venv/
+.pipcache/
+.tmp/
+.cache/
+__pycache__/
+*.pyc
+*.log
+
+# raw downloads are large and re-downloadable, except the soil maps the app needs at runtime
+data/raw/*
+!data/raw/soil/
+data/processed/plantvillage/
+data/processed/produce/
+
+# per-location weather models are trained on demand
+models/weather/
+*.zip

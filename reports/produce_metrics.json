@@ -1,0 +1,179 @@
+{
+  "arch": "efficientnet_b0",
+  "img_size": 224,
+  "split": "test",
+  "accuracy": 0.9936440677966102,
+  "macro_f1": 0.9935520670228117,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.155730449301856,
+      "val_acc": 0.9224318658280922,
+      "val_f1": 0.9212315249835732
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9701212704181671,
+      "val_acc": 0.8846960167714885,
+      "val_f1": 0.8766425075978017
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.808919927903584,
+      "val_acc": 0.9622641509433962,
+      "val_f1": 0.9617597027717735
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.7102218287331717,
+      "val_acc": 0.9853249475890985,
+      "val_f1": 0.9855851246269391
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6658136853149959,
+      "val_acc": 0.989517819706499,
+      "val_f1": 0.9892855320905324
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6442821025848389,
+      "val_acc": 0.9979035639412998,
+      "val_f1": 0.9981283422459893
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6317645617893763,
+      "val_acc": 0.9979035639412998,
+      "val_f1": 0.9981283422459893
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6183426431247167,
+      "val_acc": 0.9937106918238994,
+      "val_f1": 0.9938152186914828
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6117978768689292,
+      "val_acc": 0.9937106918238994,
+      "val_f1": 0.9944462742020841
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6038112103939056,
+      "val_acc": 0.9979035639412998,
+      "val_f1": 0.9981283422459893
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.603237533569336,
+      "val_acc": 0.9958071278825996,
+      "val_f1": 0.9961500509294627
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.602691331080028,
+      "val_acc": 0.9958071278825996,
+      "val_f1": 0.9961500509294627
+    }
+  ],
+  "per_class": {
+    "fresh_apple": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 25.0
+    },
+    "fresh_banana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 45.0
+    },
+    "fresh_grape": {
+      "precision": 0.9310344827586207,
+      "recall": 1.0,
+      "f1-score": 0.9642857142857143,
+      "support": 27.0
+    },
+    "fresh_guava": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 34.0
+    },
+    "fresh_jujube": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 35.0
+    },
+    "fresh_orange": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 32.0
+    },
+    "fresh_pomegranate": {
+      "precision": 0.9583333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9787234042553191,
+      "support": 23.0
+    },
+    "fresh_strawberry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22.0
+    },
+    "rotten_apple": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 22.0
+    },
+    "rotten_banana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 28.0
+    },
+    "rotten_grape": {
+      "precision": 1.0,
+      "recall": 0.9411764705882353,
+      "f1-score": 0.9696969696969697,
+      "support": 34.0
+    },
+    "rotten_guava": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 31.0
+    },
+    "rotten_jujube": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 29.0
+    },
+    "rotten_orange": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 27.0
+    },
+    "rotten_pomegranate": {
+      "precision": 1.0,
+      "recall": 0.96875,
+      "f1-score": 0.9841269841269841,
+      "support": 32.0
+    },
+    "rotten_strawberry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 26.0
+    }
+  }
+}
